@@ -1,0 +1,5 @@
+{
+  "name": "UniStudyMate - 大学学习需求系统",
+  "description": "一个面向大学生的学习搭子社交平台核心模块，支持发布、浏览、管理学习需求及申请匹配。",
+  "requestFramePermissions": []
+}
